@@ -1,0 +1,23 @@
+name: MiniGPT
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  MiniGPT:
+    type: application
+    platform: iOS
+    sources: [MiniGPT]
+    info:
+      path: MiniGPT/Info.plist
+      properties:
+        CFBundleDisplayName: MiniGPT
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.minigpt
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
